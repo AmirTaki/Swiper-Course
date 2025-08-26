@@ -3,7 +3,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const swiper = new Swiper (".swiper-container", {
         slidesPerView :1,
         spaceBetween: 20,
-        loop: true,
+        loop: false,
+
         pagination: {
             el :  ".swiper-pagination",
         }, 
@@ -11,6 +12,17 @@ document.addEventListener("DOMContentLoaded", () => {
             nextEl: ".swiper-button-next",
             prevEl: ".swiper-button-prev",
         },
+        // autoplay : true
+        autoplay : {
+            delay: 1000,
+            disableOnInteraction: true,
+            stopOnLastSlide : false,
+            reverseDirection: true,
+            pauseOnMouseEnter : true
+        }
+        
+        
+        ,
         breakpoints:{
             600 : {
                 slidesPerView : 2,
