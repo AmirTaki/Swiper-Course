@@ -11,34 +11,11 @@ document.addEventListener("DOMContentLoaded", () => {
             nextEl: ".swiper-button-next",
             prevEl: ".swiper-button-prev",
         },
-        simulateTouch : true,
-        touchAngle : 45,
-        touchRatio:1,
-        grabCourse: true,
-
-        mouseWheel: true,
-
-        autoplay : true, 
-
-        on: {
-            // touchStart: () => {
-            //     alert("touch start")
-            // },
-          
-            // touchMove : () => {
-            //     alert("touch move")
-            // },
-            // touchEnd : () => {
-            //     alert ("touch end")
-            // },
-
-
-            // mouseDown : () => {
-            //     alert("mouse down")
-            // }
-            autoplay : () => {
-                alert ("autoplay")
-            }
+        
+        zoom : {
+            toggle: true, 
+            maxRatio: 5,
+            minRatio: 1
         }
 
 
